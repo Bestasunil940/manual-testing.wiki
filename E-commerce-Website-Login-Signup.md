@@ -3,7 +3,7 @@ Login page is the first step a user faces to access a website/application of any
 
 Test Strategy:
 QA Entry Criteria:
-- QA will be sharing a Code Drop Template with dev to share details of the feature/web lab etc Link
+- QA will be sharing a Code Drop Template with dev to share details of the feature/Link
 - Unit test report should be shared by DEV with greater than 90% pass percentage
 - Sing-off on test cases by stake holders
 
