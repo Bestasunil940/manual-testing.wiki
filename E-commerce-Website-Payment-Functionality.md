@@ -33,6 +33,7 @@ Test Cases – Functional Testing:
 17. To verify that after placing an order, the total price should be zero.
 
 Test Cases for Credit/Debit Card Options:
+
 No.	Card number	Expiry date	CVV
 1.	Valid	       Invalid	      Invalid
 2.	Valid	       Valid	      Invalid
