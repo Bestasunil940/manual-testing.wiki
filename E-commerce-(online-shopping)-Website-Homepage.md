@@ -15,12 +15,12 @@ QA Exit Criteria:
 - All stake holders signed off the E2E test scenarios
 
 Test Cases – Functional Testing:
-1.To verify the home page should be displayed after a successful login or not.
-2.To verify that the user name is displayed on the homepage or not.
-3.To verify that the home page is in different browsers.
-4.To verify that the products are displayed on the home page or not.
-5.To verify that the search functionality is available on the home page or not.
-6.To verify that products on the home page are clickable or not.
-7.To verify that the alignment on the home page.
-8.To verify that the products are displayed as categorized on the home page or not.
-9.To verify that user profile is available on the home page or not.
+1. To verify the home page should be displayed after a successful login or not.
+2. To verify that the user name is displayed on the homepage or not.
+3. To verify that the home page is in different browsers.
+4. To verify that the products are displayed on the home page or not.
+5. To verify that the search functionality is available on the home page or not.
+6. To verify that products on the home page are clickable or not.
+7. To verify that the alignment on the home page.
+8. To verify that the products are displayed as categorized on the home page or not.
+9. To verify that user profile is available on the home page or not.
