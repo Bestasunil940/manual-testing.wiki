@@ -3,7 +3,7 @@ Once the user has selected the product(s), they can order the product(s) through
 
 Test Strategy:
 QA Entry Criteria:
-- QA will be sharing a Code Drop Template with dev to share details of the feature/web lab etc Link
+- QA will be sharing a Code Drop Template with dev to share details of the feature/Link
 - Unit test report should be shared by DEV with greater than 90% pass percentage
 - Sing-off on test cases by stake holders
 QA Exit Criteria:
@@ -33,13 +33,13 @@ Test Cases – Functional Testing:
 17. To verify that after placing an order, the total price should be zero.
 
 Test Cases for Credit/Debit Card Options:
-No	Card number	Expiry date	CVV
-1	Valid	Invalid	Invalid
-2	Valid	Valid	Invalid
-3	Valid	Valid	Valid
-4	Invalid	Valid	Valid
-5	Invalid	Invalid	Valid
-6	Invalid	Invalid	Invalid
+No.	Card number	Expiry date	CVV
+1.	Valid	       Invalid	      Invalid
+2.	Valid	       Valid	      Invalid
+3.	Valid	       Valid	      Valid
+4.	Invalid	       Valid	      Valid
+5.	Invalid	       Invalid	      Valid
+6.	Invalid	       Invalid	      Invalid
 
 Test Cases for Net banking Options:
 1. Verify that net banking options are available with radio button or not
@@ -48,21 +48,23 @@ Test Cases for Net banking Options:
 4. Verify that the user is getting selected net banking interface or not
 
 Positive Test cases for Payment Gateway:
-1.Verify that the user is able to save card information or not.
-2.Verify that the user is able to see the correct amount or not.
-3.Verify that the user is able to see proceed with null value in the cart.
-4.Verify that the user is able to proceed with the blocked card or not.
-5.Verify that the user is able to proceed with expired card data or not
-6.Verify that the user is able to get a confirmation message for successful payment.
-7.Verify that the pop-up window is displayed when the session has expired
-8.Verify that the user is able to select a message after an unsuccessful payment.
-9.Verify that click on the back button of the browser button while the payment process
-10.Verify that payment process when the session gets expired
-11.Verify that the user is able to change the language while the payment process
+1. Verify that the user is able to save card information or not.
+2. Verify that the user is able to see the correct amount or not.
+3. Verify that the user is able to see proceed with null value in the cart.
+4. Verify that the user is able to proceed with the blocked card or not.
+5. Verify that the user is able to proceed with expired card data or not
+6. Verify that the user is able to get a confirmation message for successful payment.
+7. Verify that the pop-up window is displayed when the session has expired
+8. Verify that the user is able to select a message after an unsuccessful payment.
+9. Verify that click on the back button of the browser button while the payment process
+10. Verify that payment process when the session gets expired
+11. Verify that the user is able to change the language while the payment process
 
 Negative Test cases for Payment Gateway:
-1.Verify if the payment gateway stops responding while transaction
-2.Verify that the Payment Process when the session expires
-3.Verify that the payment transaction process while disconnecting network connection 
-4.Verify that back button functionality while payment process
-5.Verify that refresh button functionality while payment process
+1. Verify if the payment gateway stops responding while transaction
+2. Verify that the Payment Process when the session expires
+3. Verify that the payment transaction process while disconnecting network connection 
+4. Verify that back button functionality while payment process
+5. Verify that refresh button functionality while payment process
+
+***
